@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio – Mael RIEU</title>
+
+  <!-- Fonts Google -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Feuille de styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="progress-bar"></div>
+
+<!-- ═══════════════ NAVBAR ═══════════════ -->
+<nav>
+  <a href="#accueil" class="nav-logo">MR<span>.</span>portfolio</a>
+
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#accueil" class="active">Accueil</a></li>
+    <li><a href="#parcours">Mon parcours</a></li>
+    <li><a href="#realisations">Réalisations</a></li>
+    <li><a href="#veille">Veille techno.</a></li>
+  </ul>
+
+  <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- ═══════════════ HERO ═══════════════ -->
+<section id="accueil">
+  <div class="hero-glow"></div>
+  <div class="hero-badge">BTS SIO · Option SLAM · 2024–2026</div>
+  <h1 class="hero-name">Mael RIEU</h1>
+  <p class="hero-sub">// DÉVELOPPEUR EN FORMATION</p>
+  <p class="hero-desc">
+    Ce portfolio présente mon parcours de formation en BTS SIO SLAM, mes réalisations techniques et ma veille technologique.
+  </p>
+</section>
+
+<!-- ═══════════════ PARCOURS ═══════════════ -->
+<section id="parcours">
+  <div class="section-inner">
+    <p class="section-label">01 — Mon parcours</p>
+    <h2 class="section-title">Formation & Diplômes</h2>
+    <p class="section-lead">Après un Bac MSPC, j'ai choisi de me réorienter vers l'informatique en intégrant le BTS SIO, option SLAM.</p>
+    <div class="divider"></div>
+
+    <div class="parcours-grid">
+      <div class="parcours-card">
+        <h3>Bac Pro MSPC</h3>
+        <p>Maintenance des Systèmes de Production Connectés. Formation de 3 ans qui m'a donné un sens du terrain et de la rigueur technique.</p>
+        <span class="tag">2021 – 2024</span>
+      </div>
+      <div class="parcours-card">
+        <h3>BTS SIO – SLAM</h3>
+        <p>Solutions Logicielles et Applications Métiers. Formation de 2 ans centrée sur le développement d'applications web, mobile et bases de données.</p>
+        <span class="tag">2024 – 2026</span>
+      </div>
+      <div class="parcours-card">
+        <h3>Après le BTS — En réflexion</h3>
+        <p>Poursuite envisagée en <strong style="color:var(--accent2)">Licence Professionnelle Métiers de l'Informatique</strong>. D'autres voies restent ouvertes selon les opportunités (BUT, Bachelor, alternance).</p>
+        <span class="tag">Projet en réflexion</span>
+      </div>
+    </div>
+
+    <div class="bts-detail">
+      <h3>Détail du BTS SIO – Option SLAM</h3>
+      <div class="bts-row">
+        <div class="bts-col">
+          <h4>Compétences développées</h4>
+          <ul>
+            <li>Programmation (HTML, CSS, Python, PHP, JS, Kotlin)</li>
+            <li>Développement web & frameworks</li>
+            <li>Applications mobiles</li>
+            <li>Bases de données (SQL, MySQL)</li>
+            <li>Gestion de projets (Agile, cycle en V)</li>
+            <li>Documentation technique</li>
+          </ul>
+        </div>
+        <div class="bts-col">
+          <h4>Organisation</h4>
+          <ul>
+            <li>Durée : 2 ans (BAC+2)</li>
+            <li>Stages : 10 à 12 semaines</li>
+            <li>Matières générales + pro</li>
+            <li>Anglais technique</li>
+            <li>Culture générale & expression</li>
+            <li>Économie, management, droit</li>
+          </ul>
+        </div>
+        <div class="bts-col">
+          <h4>Débouchés métiers</h4>
+          <ul>
+            <li>Développeur web / mobile</li>
+            <li>Analyste-programmeur</li>
+            <li>Intégrateur d'applications</li>
+            <li>Testeur / chargé de validation</li>
+            <li>Licence Pro ou BUT Informatique</li>
+            <li>École d'ingénieurs (admissions parallèles)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ RÉALISATIONS ═══════════════ -->
+<section id="realisations">
+  <div class="section-inner">
+    <p class="section-label">02 — Réalisations</p>
+    <h2 class="section-title">Projets & Travaux</h2>
+    <p class="section-lead">Projets scolaires, personnels, stages et TP réalisés tout au long de ma formation.</p>
+    <div class="divider"></div>
+
+    <div class="real-grid">
+      <div class="real-card">
+        <h3>TP Majeurs</h3>
+        <p>Travaux pratiques et mini-projets réalisés lors de la première et deuxième année de BTS SIO.</p>
+        <div class="real-tech"><span>Scolaire</span><span>2024–2026</span></div>
+      </div>
+
+      <div class="real-card">
+        <h3>Stage SIO1</h3>
+        <p>Stage chez Ornementation & Reproduction (mai–juin 2025). Modification de la navbar, galerie de chantiers, logo du site et bloc de contact.</p>
+        <div class="real-tech"><span>2025</span><span>HTML</span><span>CSS</span><span>JS</span></div>
+        <button class="modal-btn" onclick="openPdf('theme/Rapport_de_stage_SIO12.pdf', 'Rapport de stage – SIO1')">Voir le rapport de stage</button>
+      </div>
+
+      <div class="real-card">
+        <h3>Stage SIO2</h3>
+        <p>Stage de deuxième année en cours de planification — entreprise et missions à définir.</p>
+        <div class="real-tech"><span>2026</span><span>Angular V15</span><span>HTML</span><span>CSS</span><span>TypeScript</span></div>
+        <button class="modal-btn" onclick="openPdf('theme/rapport_stage_SIO22.pdf', 'Rapport de stage – SIO2')">Voir le rapport de stage</button>
+      </div>
+
+      <div class="real-card" style="">
+        <h3>Certifications</h3>
+        <p>Certifications complémentaires obtenues en parallèle de la formation pour renforcer mon profil professionnel.</p>
+        <div class="real-tech"><span>Pix</span></div>
+        <button class="modal-btn" onclick="">Voir les certifications</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ VEILLE TECHNO ═══════════════ -->
+<section id="veille">
+  <div class="section-inner">
+    <p class="section-label">03 — Veille technologique</p>
+    <h2 class="section-title">Articles & Ressources</h2>
+    <p class="section-lead">Sélection d'articles et de ressources suivis durant ma formation en BTS SIO.</p>
+    <div class="divider"></div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ MODAL PDF ═══════════════ -->
+<div class="modal-overlay" id="pdfModal">
+  <div class="modal-box">
+    <div class="modal-header">
+      <span id="modalTitle">Rapport de stage</span>
+      <button class="modal-close" onclick="closePdf()" aria-label="Fermer">✕</button>
+    </div>
+    <div class="modal-body" id="modalBody"></div>
+  </div>
+</div>
+
+<!-- ═══════════════ FOOTER ═══════════════ -->
+<footer>
+  <p>&copy; 2026 – Portfolio BTS SIO · <a href="#accueil">Mael RIEU</a></p>
+</footer>
+
+<button id="back-top" aria-label="Retour en haut">↑</button>
+
+<!-- Script principal -->
+<script src="script.js"></script>
+
+</body>
+</html>
