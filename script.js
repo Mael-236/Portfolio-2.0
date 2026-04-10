@@ -95,6 +95,45 @@ document.addEventListener('keydown', e => {
   if (e.key === 'Escape') closePdf();
 });
 
+const certifModal = document.getElementById('certifModal');
+
+function openCertif() {
+  certifModal.classList.add('open');
+  document.body.style.overflow = 'hidden';
+
+  // Anime les barres de progression avec un léger délai (effet visuel)
+  setTimeout(() => {
+    certifModal.querySelectorAll('.pix-bar-fill').forEach(bar => {
+      bar.style.width = bar.dataset.pct + '%';
+    });
+  }, 120);
+}
+
+function closeCertif() {
+  certifModal.classList.remove('open');
+  document.body.style.overflow = '';
+
+  // Remet les barres à 0 pour la prochaine ouverture
+  setTimeout(() => {
+    certifModal.querySelectorAll('.pix-bar-fill').forEach(bar => {
+      bar.style.width = '0%';
+    });
+  }, 300);
+}
+
+// Ferme le modal certif en cliquant sur l'overlay (hors de la box)
+function handleCertifOverlayClick(e) {
+  if (e.target === certifModal) closeCertif();
+}
+
+// Ferme les deux modaux avec la touche Échap
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') {
+    closePdf();
+    closeCertif();
+  }
+});
+
 /* ─── ANIMATION AU SCROLL (IntersectionObserver) ─── */
 const observer = new IntersectionObserver((entries) => {
   entries.forEach(entry => {
