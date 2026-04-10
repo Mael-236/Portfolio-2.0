@@ -169,111 +169,26 @@
     <h2 class="section-title">Articles & Ressources</h2>
     <p class="section-lead">Sélection d'articles et de ressources suivis durant ma formation en BTS SIO — focus sur les technologies de super-résolution et d'upscaling graphique.</p>
     <div class="divider"></div>
+ 
+    <!-- Grille alimentée dynamiquement via les flux RSS
+    <div class="veille-grid" id="veille-grid">
+       Les squelettes de chargement sont injectés par script.js
+    </div> -->
 
-    <div class="veille-grid">
-
-      <!-- DLSS 4 -->
-      <a class="veille-card veille-item" href="https://wccftech.com/tag/upscaling/feed/" target="_blank" rel="noopener">
-        <div class="veille-card-meta">
-          <span class="veille-source">NVIDIA Newsroom</span>
-          <span class="veille-date">Janv. 2025</span>
-        </div>
-        <h4>DLSS 4 – Multi Frame Generation & modèle Transformer</h4>
-        <p>NVIDIA présente DLSS 4 avec la génération multi-frames (jusqu'à ×4) propulsée par le modèle Transformer de RTX 50, remplaçant le CNN historique.</p>
-        <div class="veille-tech-tags">
-          <span class="veille-tech-tag">DLSS 4</span>
-          <span class="veille-tech-tag">IA</span>
-          <span class="veille-tech-tag">RTX 50</span>
-        </div>
-      </a>
-
-      <!-- FSR 4 -->
-      <a class="veille-card veille-item" href="https://gpuopen.com/fidelityfx-super-resolution/" target="_blank" rel="noopener">
-        <div class="veille-card-meta">
-          <span class="veille-source">AMD GPUOpen</span>
-          <span class="veille-date">2025</span>
-        </div>
-        <h4>FSR 4 – Super-résolution ML sur RDNA 4</h4>
-        <p>AMD passe à un pipeline ML natif avec FSR 4 sur les GPU RX 9000. Qualité upscaling proche du natif et compatibilité open source maintenue.</p>
-        <div class="veille-tech-tags">
-          <span class="veille-tech-tag">FSR 4</span>
-          <span class="veille-tech-tag">AMD</span>
-          <span class="veille-tech-tag">RDNA 4</span>
-        </div>
-      </a>
-
-      <!-- XeSS 2 -->
-      <a class="veille-card veille-item" href="https://www.intel.com/content/www/us/en/products/docs/discrete-gpus/arc/xess.html" target="_blank" rel="noopener">
-        <div class="veille-card-meta">
-          <span class="veille-source">Intel Arc</span>
-          <span class="veille-date">2024–2025</span>
-        </div>
-        <h4>XeSS 2 – Frame Generation & Xe Low Latency</h4>
-        <p>Intel enrichit XeSS 2 avec la génération de frames et une solution anti-latence concurrente de Reflex. Disponible sur GPU Intel et partenaires.</p>
-        <div class="veille-tech-tags">
-          <span class="veille-tech-tag">XeSS 2</span>
-          <span class="veille-tech-tag">Intel</span>
-          <span class="veille-tech-tag">Frame Gen</span>
-        </div>
-      </a>
-
-      <!-- Comparatif upscalers -->
-      <a class="veille-card veille-item" href="https://www.digitalfoundry.net" target="_blank" rel="noopener">
-        <div class="veille-card-meta">
-          <span class="veille-source">Digital Foundry</span>
-          <span class="veille-date">Veille continue</span>
-        </div>
-        <h4>Comparatifs DLSS vs FSR vs XeSS en conditions réelles</h4>
-        <p>Digital Foundry publie régulièrement des analyses techniques pixel-perfect comparant les upscalers sur les jeux AAA récents.</p>
-        <div class="veille-tech-tags">
-          <span class="veille-tech-tag">DLSS</span>
-          <span class="veille-tech-tag">FSR</span>
-          <span class="veille-tech-tag">XeSS</span>
-          <span class="veille-tech-tag">Benchmark</span>
-        </div>
-      </a>
-
-      <!-- Frame generation latency -->
-      <a class="veille-card veille-item" href="https://www.techpowerup.com" target="_blank" rel="noopener">
-        <div class="veille-card-meta">
-          <span class="veille-source">TechPowerUp</span>
-          <span class="veille-date">Veille continue</span>
-        </div>
-        <h4>Frame Generation & latence — le compromis technique</h4>
-        <p>Analyse de la latence induite par la génération de frames (DLSS FG, FSR FG, Lossless Scaling) et des solutions logicielles pour la compenser.</p>
-        <div class="veille-tech-tags">
-          <span class="veille-tech-tag">Frame Gen</span>
-          <span class="veille-tech-tag">Latence</span>
-          <span class="veille-tech-tag">GPU</span>
-        </div>
-      </a>
-
-      <!-- RSS / sources de veille -->
-      <a class="veille-card veille-item" href="https://www.tomshardware.com/rss.xml" target="_blank" rel="noopener">
-        <div class="veille-card-meta">
-          <span class="veille-source">Tom's Hardware</span>
-          <span class="veille-date">RSS – Flux actif</span>
-        </div>
-        <h4>Flux RSS Hardware & GPU — source principale de veille</h4>
-        <p>Actualité GPU, drivers, annonces NVIDIA / AMD / Intel. Flux RSS intégré dans mon agrégateur pour suivre les sorties DLSS, FSR et XeSS en temps réel.</p>
-        <div class="veille-tech-tags">
-          <span class="veille-tech-tag">RSS</span>
-          <span class="veille-tech-tag">GPU</span>
-          <span class="veille-tech-tag">Hardware</span>
-        </div>
-      </a>
-
-    </div>
-
+    <p></p>
+ 
     <!-- Bloc sources RSS -->
     <div class="veille-rss-info">
-      <p>📡 <strong>Flux RSS suivis pour cette veille :</strong></p>
-      <p>→ <a href="https://www.tomshardware.com/rss.xml" target="_blank">Tom's Hardware — RSS général</a></p>
-      <p>→ <a href="https://www.digitalfoundry.net/feed" target="_blank">Digital Foundry — RSS</a></p>
-      <p>→ <a href="https://gpuopen.com/feed/" target="_blank">AMD GPUOpen — Blog RSS</a></p>
-      <p>→ <a href="https://nvidianews.nvidia.com/rss/news.rss" target="_blank">NVIDIA Newsroom — RSS</a></p>
+      <!-- <p>📡 <strong>Flux RSS suivis pour cette veille :</strong></p>
+      <p>→ <a href="https://wccftech.com/tag/nvidia-dlss/feed/" target="_blank">WCCFTech — tag DLSS</a></p>
+      <p>→ <a href="https://wccftech.com/tag/amd-fsr/feed/" target="_blank">WCCFTech — tag FSR</a></p>
+      <p>→ <a href="https://wccftech.com/tag/intel-xess/feed/" target="_blank">WCCFTech — tag XeSS</a></p>
+      <p>→ <a href="https://wccftech.com/tag/upscaling/feed/" target="_blank">WCCFTech — tag Upscaling</a></p>
+      <p>→ <a href="https://www.tweaktown.com/news-feed/" target="_blank">TweakTown — News (filtré)</a></p>
+      <p>→ <a href="https://www.tomshardware.com/feeds/all" target="_blank">Tom's Hardware — All (filtré)</a></p> -->
+      <a href="https://nvidianews.nvidia.com/news/nvidia-dlss-5-delivers-ai-powered-breakthrough-in-visual-fidelity-for-games">Exemple Dlss</a>
     </div>
-
+ 
   </div>
 </section>
 

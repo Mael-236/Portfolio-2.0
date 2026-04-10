@@ -780,24 +780,122 @@ footer a:hover { text-decoration: underline; }
 .pix-link-btn svg { width: 14px; height: 14px; }
 
 /* ═══ VEILLE CARDS ═══ */
-.veille-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.2rem; }
+.veille-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.2rem;
+}
+
 .veille-card {
-  background: rgba(255,255,255,.03); border: 1px solid rgba(255,255,255,.08);
-  border-radius: 10px; padding: 1.2rem 1.4rem;
-  display: flex; flex-direction: column; gap: .7rem;
+  background: rgba(255,255,255,.03);
+  border: 1px solid rgba(255,255,255,.08);
+  border-radius: 10px;
+  padding: 1.2rem 1.4rem;
+  display: flex;
+  flex-direction: column;
+  gap: .7rem;
   transition: border-color .2s, background .2s, transform .2s;
   text-decoration: none;
+  min-height: 160px;
 }
-.veille-card:hover { border-color: #7cffd4; background: rgba(124,255,212,.04); transform: translateY(-3px); }
-.veille-card-meta { display: flex; align-items: center; justify-content: space-between; gap: .5rem; }
-.veille-source { font-family: 'Space Mono', monospace; font-size: .7rem; color: #7cffd4; text-transform: uppercase; letter-spacing: .06em; }
-.veille-date { font-family: 'Space Mono', monospace; font-size: .68rem; color: rgba(255,255,255,.35); }
-.veille-card h4 { font-family: 'Syne', sans-serif; font-size: .95rem; color: #fff; margin: 0; line-height: 1.4; }
-.veille-card p { font-size: .82rem; color: rgba(255,255,255,.55); margin: 0; line-height: 1.5; }
-.veille-tech-tags { display: flex; flex-wrap: wrap; gap: .35rem; margin-top: auto; }
-.veille-tech-tag { background: rgba(255,110,247,.08); border: 1px solid rgba(255,110,247,.2); color: rgba(255,255,255,.7); font-family: 'Space Mono', monospace; font-size: .68rem; padding: .2rem .5rem; border-radius: 3px; }
-.veille-rss-info { margin-top: 1.8rem; padding: 1rem 1.2rem; background: rgba(255,255,255,.03); border: 1px dashed rgba(255,255,255,.12); border-radius: 8px; }
-.veille-rss-info p { font-family: 'Space Mono', monospace; font-size: .75rem; color: rgba(255,255,255,.45); margin: 0 0 .5rem; }
+.veille-card:hover {
+  border-color: #7cffd4;
+  background: rgba(124,255,212,.04);
+  transform: translateY(-3px);
+}
+.veille-card-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .5rem;
+}
+.veille-source {
+  font-family: 'Space Mono', monospace;
+  font-size: .7rem;
+  color: #7cffd4;
+  text-transform: uppercase;
+  letter-spacing: .06em;
+}
+.veille-date {
+  font-family: 'Space Mono', monospace;
+  font-size: .68rem;
+  color: rgba(255,255,255,.35);
+}
+.veille-card h4 {
+  font-family: 'Syne', sans-serif;
+  font-size: .95rem;
+  color: #fff;
+  margin: 0;
+  line-height: 1.4;
+}
+.veille-card p {
+  font-size: .82rem;
+  color: rgba(255,255,255,.55);
+  margin: 0;
+  line-height: 1.5;
+}
+.veille-tech-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem;
+  margin-top: auto;
+}
+.veille-tech-tag {
+  background: rgba(255,110,247,.08);
+  border: 1px solid rgba(255,110,247,.2);
+  color: rgba(255,255,255,.7);
+  font-family: 'Space Mono', monospace;
+  font-size: .68rem;
+  padding: .2rem .5rem;
+  border-radius: 3px;
+}
+
+/* ─── Squelettes de chargement ─── */
+@keyframes skeletonPulse {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.4; }
+}
+
+.veille-skeleton {
+  pointer-events: none;
+  animation: skeletonPulse 1.6s ease-in-out infinite;
+  gap: .9rem;
+}
+
+.skel-line {
+  height: 12px;
+  background: rgba(255,255,255,.08);
+  border-radius: 4px;
+}
+.skel-short  { width: 40%; }
+.skel-long   { width: 90%; height: 14px; }
+.skel-medium { width: 70%; }
+.skel-tags   { display: flex; gap: .4rem; margin-top: auto; }
+.skel-tag    { width: 52px; height: 20px; background: rgba(255,255,255,.06); border-radius: 3px; }
+
+/* ─── Message d'erreur / vide ─── */
+.veille-empty {
+  grid-column: 1 / -1;
+  font-family: 'Space Mono', monospace;
+  font-size: .8rem;
+  color: rgba(255,255,255,.35);
+  text-align: center;
+  padding: 2rem 0;
+}
+
+.veille-rss-info {
+  margin-top: 1.8rem;
+  padding: 1rem 1.2rem;
+  background: rgba(255,255,255,.03);
+  border: 1px dashed rgba(255,255,255,.12);
+  border-radius: 8px;
+}
+.veille-rss-info p {
+  font-family: 'Space Mono', monospace;
+  font-size: .75rem;
+  color: rgba(255,255,255,.45);
+  margin: 0 0 .5rem;
+}
 .veille-rss-info p:last-child { margin: 0; }
 .veille-rss-info a { color: #7cffd4; text-decoration: none; }
 .veille-rss-info a:hover { text-decoration: underline; }
